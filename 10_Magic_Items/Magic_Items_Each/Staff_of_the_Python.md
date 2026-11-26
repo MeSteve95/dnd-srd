@@ -1,6 +1,6 @@
 # Staff of the Python
 
-*Staff, Uncommon (Requires Attunement)* magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While holding it, you have a +2 bonus to spell attack rolls.
+*Staff, Uncommon (Requires Attunement)*
 
 As a Magic action, you can throw this staff so that it lands in an unoccupied space within 10 feet of you, causing the staff to become a **Giant Constrictor Snake** in that space. The snake is under your control and shares your Initiative count, taking its turn immediately after yours.
 
