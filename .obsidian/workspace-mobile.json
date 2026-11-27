@@ -8,34 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b99a9f5ca40fe790",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10_Magic_Items/Magic_Items_Each/Belt_of_Storm_Giant_Strength.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Belt_of_Storm_Giant_Strength"
-            }
-          },
-          {
-            "id": "c4427fff6c3edb61",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10_Magic_Items/Magic_Items_Each/Potion_of_Storm_Giant_Strength.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Potion_of_Storm_Giant_Strength"
-            }
-          },
-          {
             "id": "b253e06562df9f21",
             "type": "leaf",
             "state": {
@@ -64,35 +36,21 @@
             }
           },
           {
-            "id": "9629e9528182c4b5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10_Magic_Items/Magic_Items_Each/Ioun_Stone.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ioun_Stone"
-            }
-          },
-          {
             "id": "5ecd62d299542696",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Magic_Items/Magic_Items_Each/Spell_Scroll.md",
+                "file": "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_9.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Spell_Scroll"
+              "title": "Spell_Scroll_Level_9"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -246,6 +204,18 @@
   },
   "active": "5ecd62d299542696",
   "lastOpenFiles": [
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_9.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_8.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_7.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_6.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_5.md",
+    "10_Magic_Items/Magic_Items_Each/Sovereign_Glue.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_4.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Cantrip.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_3.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_2.md",
+    "10_Magic_Items/Magic_Items_Each/Spell_Scroll_Level_1.md",
     "10_Magic_Items/Magic_Items_Each/Ioun_Stone.md",
     "10_Magic_Items/Magic_Items_Each/Figurine_of_Wondrous_Power.md",
     "10_Magic_Items/Magic_Items_Each/Feather_Token.md",
@@ -259,18 +229,6 @@
     "10_Magic_Items/Magic_Items_Each/Belt_of_Storm_Giant_Strength.md",
     "10_Magic_Items/Magic_Items_Each/Belt_of_Stone_Giant_Strength.md",
     "10_Magic_Items/Magic_Items_Each/Belt_of_Hill_Giant_Strength.md",
-    "10_Magic_Items/Magic_Items_Each/Belt_of_Giant_Strength.md",
-    "10_Magic_Items/Magic_Items_Each/Belt_of_Frost_Giant_Strength.md",
-    "10_Magic_Items/Magic_Items_Each/Belt_of_Fire_Giant_Strength.md",
-    "10_Magic_Items/Magic_Items_Each/Belt_of_Cloud_Giant_Strength.md",
-    "10_Magic_Items/Magic_Items_Each/Belt_of_Dwarvenkind.md",
-    "10_Magic_Items/Magic_Items_Each/Spell_Scroll.md",
-    "10_Magic_Items/Magic_Items_Each/Ammunition_+1.md",
-    "10_Magic_Items/Magic_Items_Each/Shield +1.md",
-    "10_Magic_Items/Magic_Items_Each/Wand_of_the_War_Mage_+1.md",
-    "10_Magic_Items/Magic_Items_Each/Armor_+1.md",
-    "10_Magic_Items/Magic_Items_Each/Weapon_+1.md",
-    "10_Magic_Items/Magic_Items_Each/Ammunition_+2.md",
-    "10_Magic_Items/Magic_Items_Each/Armor_+2.md"
+    "10_Magic_Items/Magic_Items_Each/Belt_of_Giant_Strength.md"
   ]
 }
