@@ -6,9 +6,7 @@
 
 **Range:** Self
 
-**Components:** V, S, M (a focus worth 1,000+ GP, such as
-
-a crystal ball, mirror, or water-filled font)
+**Components:** V, S, M (a focus worth 1,000+ GP, such as a crystal ball, mirror, or water-filled font)
 
 **Duration:** Concentration, up to 10 minutes
 

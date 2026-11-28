@@ -6,7 +6,7 @@
 
 **Range:** Touch
 
-**Component:** V, S, M (a handful of bark)
+**Components:** V, S, M (a handful of bark)
 
 **Duration:** 1 hour
 

@@ -6,9 +6,7 @@
 
 **Range:** Self
 
-**Components:** V, S, M (a gem-encrusted statuette of
-
-yourself worth 1,500+ GP)
+**Components:** V, S, M (a gem-encrusted statuette of yourself worth 1,500+ GP)
 
 **Duration:** 10 days
 

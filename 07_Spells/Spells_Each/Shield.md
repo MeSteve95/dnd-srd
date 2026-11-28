@@ -2,7 +2,7 @@
 
 *Level 1 Abjuration (Sorcerer, Wizard)*
 
-Casting Time: Reaction, which you take when you are hit by an attack roll or targeted by the *Magic Missile*spell
+**Casting Time:** Reaction, which you take when you are hit by an attack roll or targeted by the *Magic Missile*spell
 
 **Range:** Self
 

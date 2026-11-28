@@ -6,9 +6,7 @@
 
 **Range:** Touch
 
-**Components:** V, S, M (powdered ruby worth 1,500+ GP,
-
-which the spell consumes)
+**Components:** V, S, M (powdered ruby worth 1,500+ GP, which the spell consumes)
 
 **Duration:** Until dispelled
 

@@ -6,9 +6,7 @@
 
 **Range:** Touch
 
-**Components:** V, S, M (a diamond worth 500+ GP, which
-
-the spell consumes)
+**Components:** V, S, M (a diamond worth 500+ GP, which the spell consumes)
 
 **Duration:** Instantaneous
 

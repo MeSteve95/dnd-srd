@@ -2,11 +2,11 @@
 
 *Level 2 Transmutation (Paladin)*
 
-**Casting Time:** Bonus Action, which you take immediately after hitting a creature with a Melee weapon or an Unarmed Strike
+**Casting Time:** Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike
 
 **Range:** Self
 
-**Component:** V
+**Components:** V
 
 **Duration:** Concentration, up to 1 minute
 

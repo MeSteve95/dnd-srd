@@ -4,7 +4,9 @@
 
 **Casting Time:** Action
 
-**Range:** 30 feet **Component:** V, S
+**Range:** 30 feet
+
+**Components:** V, S
 
 **Duration:** Instantaneous
 

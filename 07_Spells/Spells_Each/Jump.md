@@ -6,7 +6,7 @@
 
 **Range:** Touch
 
-**Component:** V, S, M (a grasshopper's hind leg)
+**Components:** V, S, M (a grasshopper's hind leg)
 
 **Duration:** 1 minute
 

@@ -6,9 +6,7 @@
 
 **Range:** 10 feet
 
-**Components:** V, M (rare inks worth 50+ GP, which the
-
-spell consumes)
+**Components:** V, M (rare inks worth 50+ GP, which the spell consumes)
 
 **Duration:** 1 round
 

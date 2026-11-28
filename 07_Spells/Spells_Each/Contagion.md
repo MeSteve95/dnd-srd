@@ -4,7 +4,9 @@
 
 **Casting Time:** Action
 
-**Range:** Touch **Component:** V, S
+**Range:** Touch
+
+**Components:** V, S
 
 **Duration:** 7 days
 

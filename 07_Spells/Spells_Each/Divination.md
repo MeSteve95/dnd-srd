@@ -6,9 +6,7 @@
 
 **Range:** Self
 
-**Components:** V, S, M (incense worth 25+ GP, which the
-
-spell consumes)
+**Components:** V, S, M (incense worth 25+ GP, which the spell consumes)
 
 **Duration:** Instantaneous
 

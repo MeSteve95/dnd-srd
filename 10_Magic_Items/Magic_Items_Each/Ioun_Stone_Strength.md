@@ -1,6 +1,6 @@
 # Ioun Stone (Strength)
 
-*Wondrous Item, Rarity Varies (Requires Attunement)*
+*Wondrous Item, Very Rare (Requires Attunement)*
 
 Roughly marble sized, *Ioun Stones* are named after Ioun, a god of knowledge and prophecy revered on some worlds. Many types of *Ioun Stones* exist, each type a distinct combination of shape and color.
 

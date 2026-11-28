@@ -4,7 +4,9 @@
 
 **Casting Time:** Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike
 
-**Range:** Self **Component:** V
+**Range:** Self
+
+**Components:** V
 
 **Duration:** Instantaneous
 

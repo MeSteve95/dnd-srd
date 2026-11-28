@@ -6,9 +6,7 @@
 
 **Range:** Touch
 
-**Components:** V, S, M (gem dust worth 5,000+ GP,
-
-which the spell consumes)
+**Components:** V, S, M (gem dust worth 5,000+ GP, which the spell consumes)
 
 **Duration:** Until dispelled
 
