@@ -15,9 +15,7 @@
 
 **Resistances** Bludgeoning, Piercing, Slashing
 
-**Immunities** Charmed, Frightened, Grappled, Paralyzed,
-
-Petrified, Prone, Restrained, Stunned
+**Immunities** Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned
 
 **Senses** Darkvision 30 ft.; Passive Perception 10
 

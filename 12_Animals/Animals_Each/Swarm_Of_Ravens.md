@@ -17,9 +17,11 @@
 
 **Resistances** Bludgeoning, Piercing, Slashing
 
-**Immunities** Charmed, Frightened, Grappled, Paralyzed,
+**Immunities** Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned 
 
-Petrified, Prone, Restrained, Stunned **Senses** Passive Perception 15 **Languages** None
+**Senses** Passive Perception 15 
+
+**Languages** None
 
 **CR** 1/4 (XP 50; PB +2)
 

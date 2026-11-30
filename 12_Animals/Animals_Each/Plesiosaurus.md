@@ -13,7 +13,11 @@
 | **Str 18** | +4   | +4   | **Dex 15** | +2   | +2   | **Con 16** | +3   | +3   |
 | **Int 2**  | −4   | −4   | **Wis 12** | +1   | +1   | **Cha 5**  | −3   | −3   |
 
-**Skills** Perception +3, Stealth +4 **Senses** Passive Perception 13 **Languages** None
+**Skills** Perception +3, Stealth +4 
+
+**Senses** Passive Perception 13 
+
+**Languages** None
 
 **CR** 2 (XP 450; PB +2)
 

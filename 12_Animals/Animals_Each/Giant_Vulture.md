@@ -17,7 +17,11 @@
 
 **Resistances** Necrotic
 
-**Senses** Darkvision 60 ft.; Passive Perception 13 **Languages** Understands Common but can't speak**CR** 1 (XP 200; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 13 
+
+**Languages** Understands Common but can't speak
+
+**CR** 1 (XP 200; PB +2)
 
 ## Traits
 

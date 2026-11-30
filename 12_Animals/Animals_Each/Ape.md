@@ -13,7 +13,11 @@
 | **Str 16** | +3   | +3   | **Dex 14** | +2   | +2   | **Con 14** | +2   | +2   |
 | **Int 6**  | −2   | −2   | **Wis 12** | +1   | +1   | **Cha 7**  | −2   | −2   |
 
-**Skills** Athletics +5, Perception +3 **Senses** Passive Perception 13 **Languages** None
+**Skills** Athletics +5, Perception +3 
+
+**Senses** Passive Perception 13 
+
+**Languages** None
 
 **CR** 1/2 (XP 100; PB +2)
 

@@ -15,9 +15,11 @@
 
 **Resistances** Bludgeoning, Piercing, Slashing
 
-**Immunities** Charmed, Frightened, Grappled, Paralyzed,
+**Immunities** Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned 
 
-Petrified, Prone, Restrained, Stunned **Senses** Blindsight 30 ft.; Passive Perception 8 **Languages** None
+**Senses** Blindsight 30 ft.; Passive Perception 8 
+
+**Languages** None
 
 **CR** 1/2 (XP 100; PB +2)
 

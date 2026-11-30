@@ -1,7 +1,5 @@
 # Giant Crab
 
-
-
 *Medium Beast, Unaligned*
 
 **AC** 15 **Initiative** +1 (11)

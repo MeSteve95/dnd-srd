@@ -2,7 +2,7 @@
 
 *Large Beast, Unaligned*
 
-**AC** 11 **Initiative +**1 (11)
+**AC** 11 **Initiative** +1 (11)
 
 **HP** 13 (2d10 + 2)
 
