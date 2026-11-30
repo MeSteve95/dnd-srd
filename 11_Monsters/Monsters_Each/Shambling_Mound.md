@@ -17,7 +17,11 @@
 
 **Resistances** Cold, Fire
 
-**Immunities** Lightning; Deafened, Exhaustion **Senses** Blindsight 60 ft.; Passive Perception 10**Languages** None
+**Immunities** Lightning; Deafened, Exhaustion 
+
+**Senses** Blindsight 60 ft.; Passive Perception 10
+
+**Languages** None
 
 **CR** 5 (XP 1,800; PB +3)
 

@@ -13,7 +13,13 @@
 | **Str 10** | +0   | +0   | **Dex 17** | +3   | +3   | **Con 16** | +3   | +3   |
 | **Int 12** | +1   | +1   | **Wis 13** | +1   | +4   | **Cha 15** | +2   | +2   |
 
-**Skills** Deception +5, Perception +4, Stealth +6 **Senses** Darkvision 150 ft.; Passive Perception 14**Languages** Common plus one other language **CR** 6 (XP 2,300; PB +3)
+**Skills** Deception +5, Perception +4, Stealth +6 
+
+**Senses** Darkvision 150 ft.; Passive Perception 14
+
+**Languages** Common plus one other language 
+
+**CR** 6 (XP 2,300; PB +3)
 
 ## Actions
 

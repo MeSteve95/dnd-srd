@@ -15,7 +15,11 @@
 
 **Gear** Leather Armor, Light Crossbow, Scimitar
 
-**Senses** Passive Perception 10 **Languages** Common, Thieves' Cant **CR** 1/8 (XP 25; PB +2)
+**Senses** Passive Perception 10 
+
+**Languages** Common, Thieves' Cant 
+
+**CR** 1/8 (XP 25; PB +2)
 
 ## Actions
 

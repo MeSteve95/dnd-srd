@@ -15,7 +15,11 @@
 
 **Skills** Perception +8
 
-**Senses** Darkvision 60 ft.; Passive Perception 18 **Languages** Understands Draconic but can't speak**CR** 6 (XP 2,300; PB +3)
+**Senses** Darkvision 60 ft.; Passive Perception 18 
+
+**Languages** Understands Draconic but can't speak
+
+**CR** 6 (XP 2,300; PB +3)
 
 ## Actions
 

@@ -21,7 +21,11 @@
 
 **Gear** Studded Leather Armor
 
-**Senses** Darkvision 60 ft.; Passive Perception 13 **Languages** Common plus one other language **CR** 3 (XP 700; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 13 
+
+**Languages** Common plus one other language 
+
+**CR** 3 (XP 700; PB +2)
 
 ## Traits
 

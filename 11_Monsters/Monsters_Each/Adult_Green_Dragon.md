@@ -13,9 +13,7 @@
 | **Str 23** | +6   | +6   | **Dex 12** | +1   | +6   | **Con 21** | +5   | +5   |
 | **Int 18** | +4   | +4   | **Wis 15** | +2   | +7   | **Cha 18** | +4   | +4   |
 
-**Skills** Deception +9, Perception +12, Persuasion +9,
-
-Stealth +6
+**Skills** Deception +9, Perception +12, Persuasion +9, Stealth +6
 
 **Immunities** Poison; Poisoned
 

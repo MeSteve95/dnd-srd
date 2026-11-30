@@ -17,7 +17,11 @@
 
 **Immunities** Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned
 
-**Senses** Darkvision 60 ft.; Passive Perception 11 **Languages** Common plus two other languages **CR** 3 (XP 700; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 11 
+
+**Languages** Common plus two other languages 
+
+**CR** 3 (XP 700; PB +2)
 
 ## Actions
 

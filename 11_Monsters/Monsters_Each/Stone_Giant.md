@@ -13,7 +13,11 @@
 | **Str 23** | +6   | +6   | **Dex 15** | +2   | +5   | **Con 20** | +5   | +8   |
 | **Int 10** | +0   | +0   | **Wis 12** | +1   | +4   | **Cha 9**  | −1   | −1   |
 
-**Skills** Athletics +12, Perception +4, Stealth +5 **Senses** Darkvision 60 ft.; Passive Perception 14**Languages** Giant
+**Skills** Athletics +12, Perception +4, Stealth +5 
+
+**Senses** Darkvision 60 ft.; Passive Perception 14
+
+**Languages** Giant
 
 **CR** 7 (XP 2,900; PB +3)
 

@@ -17,7 +17,11 @@
 
 **Resistances** Necrotic
 
-**Senses** Darkvision 120 ft.; Passive Perception 17 **Languages** Common plus two other languages **CR**13 (XP 10,000, or 11,500 in lair; PB +5)
+**Senses** Darkvision 120 ft.; Passive Perception 17 
+
+**Languages** Common plus two other languages 
+
+**CR**13 (XP 10,000, or 11,500 in lair; PB +5)
 
 ## Traits
 

@@ -17,7 +17,11 @@
 
 **Vulnerabilities** Fire
 
-**Immunities** Poison; Exhaustion, Poisoned **Senses** Darkvision 60 ft.; Passive Perception 12**Languages** Primordial (Auran, Terran)
+**Immunities** Poison; Exhaustion, Poisoned 
+
+**Senses** Darkvision 60 ft.; Passive Perception 12
+
+**Languages** Primordial (Auran, Terran)
 
 **CR** 1/2 (XP 100; PB +2)
 

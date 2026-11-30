@@ -15,7 +15,11 @@
 
 **Skills** Perception +2, Performance +6, Stealth +5
 
-**Senses** Passive Perception 12 **Languages** Common, Elvish, Sylvan **CR** 1/2 (XP 100; PB +2)
+**Senses** Passive Perception 12 
+
+**Languages** Common, Elvish, Sylvan 
+
+**CR** 1/2 (XP 100; PB +2)
 
 ## Traits
 

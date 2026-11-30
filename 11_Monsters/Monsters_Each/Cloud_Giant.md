@@ -13,7 +13,11 @@
 | **Str 27** | +8   | +8   | **Dex 10** | +0   | +0   | **Con 22** | +6   | +10  |
 | **Int 12** | +1   | +1   | **Wis 16** | +3   | +7   | **Cha 16** | +3   | +3   |
 
-**Skills** Insight +7, Perception +11 **Senses** Passive Perception 21 **Languages** Common, Giant
+**Skills** Insight +7, Perception +11 
+
+**Senses** Passive Perception 21 
+
+**Languages** Common, Giant
 
 **CR** 9 (XP 5,000; PB +4)
 

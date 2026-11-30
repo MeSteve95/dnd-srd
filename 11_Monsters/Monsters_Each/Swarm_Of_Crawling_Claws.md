@@ -17,7 +17,11 @@
 
 **Immunities** Necrotic, Poison; Charmed, Exhaustion, Frightened, Grappled, Incapacitated, Paralyzed, Petrified, Poisoned, Prone, Restrained, Stunned
 
-**Senses** Blindsight 30 ft.; Passive Perception 10 **Languages** Understands Common but can't speak**CR** 3 (XP 700; PB +2)
+**Senses** Blindsight 30 ft.; Passive Perception 10 
+
+**Languages** Understands Common but can't speak
+
+**CR** 3 (XP 700; PB +2)
 
 ## Traits
 

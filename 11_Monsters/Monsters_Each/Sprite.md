@@ -13,7 +13,13 @@
 | **Str 3**  | −4   | −4   | **Dex 18** | +4   | +4   | **Con 10** | +0   | +0   |
 | **Int 14** | +2   | +2   | **Wis 13** | +1   | +1   | **Cha 11** | +0   | +0   |
 
-**Skills** Perception +3, Stealth +8 **Senses** Passive Perception 13 **Languages** Common, Elvish, Sylvan**CR** 1/4 (XP 50; PB +2)
+**Skills** Perception +3, Stealth +8 
+
+**Senses** Passive Perception 13 
+
+**Languages** Common, Elvish, Sylvan
+
+**CR** 1/4 (XP 50; PB +2)
 
 ## Actions
 

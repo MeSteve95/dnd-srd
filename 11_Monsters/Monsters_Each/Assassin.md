@@ -19,7 +19,11 @@
 
 **Gear** Light Crossbow, Shortsword, Studded Leather Armor
 
-**Senses** Passive Perception 16 **Languages** Common, Thieves' Cant **CR** 8 (XP 3,900; PB +3)
+**Senses** Passive Perception 16 
+
+**Languages** Common, Thieves' Cant 
+
+**CR** 8 (XP 3,900; PB +3)
 
 ## Traits
 

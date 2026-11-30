@@ -13,7 +13,11 @@
 | **Str 16** | +3   | +3   | **Dex 13** | +1   | +1   | **Con 16** | +3   | +3   |
 | **Int 12** | +1   | +1   | **Wis 12** | +1   | +1   | **Cha 13** | +1   | +1   |
 
-**Senses** Darkvision 60 ft.; Passive Perception 11 **Languages** Common, Giant, Primordial (Aquan) **CR**2 (XP 450; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 11 
+
+**Languages** Common, Giant, Primordial (Aquan) 
+
+**CR**2 (XP 450; PB +2)
 
 ## Traits
 

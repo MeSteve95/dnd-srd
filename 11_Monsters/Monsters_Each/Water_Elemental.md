@@ -17,7 +17,11 @@
 
 **Immunities** Poison; Exhaustion, Grappled, Paralyzed,
 
-Petrified, Poisoned, Prone, Restrained, Unconscious **Senses** Darkvision 60 ft.; Passive Perception 10**Languages** Primordial (Aquan)
+Petrified, Poisoned, Prone, Restrained, Unconscious 
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** Primordial (Aquan)
 
 **CR** 5 (XP 1,800; PB +3)
 

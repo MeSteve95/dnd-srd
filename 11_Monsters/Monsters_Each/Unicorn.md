@@ -13,7 +13,13 @@
 | **Str 18** | +4   | +4   | **Dex 14** | +2   | +2   | **Con 15** | +2   | +2   |
 | **Int 11** | +0   | +0   | **Wis 17** | +3   | +3   | **Cha 16** | +3   | +3   |
 
-**Immunities** Poison; Charmed, Paralyzed, Poisoned **Senses** Darkvision 60 ft.; Passive Perception 13**Languages** Celestial, Elvish, Sylvan; telepathy 120 ft. **CR** 5 (XP 1,800; PB +3)
+**Immunities** Poison; Charmed, Paralyzed, Poisoned 
+
+**Senses** Darkvision 60 ft.; Passive Perception 13
+
+**Languages** Celestial, Elvish, Sylvan; telepathy 120 ft. 
+
+**CR** 5 (XP 1,800; PB +3)
 
 ## Traits
 

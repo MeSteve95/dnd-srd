@@ -13,7 +13,11 @@
 | **Str 13** | +1   | +1   | **Dex 15** | +2   | +2   | **Con 10** | +0   | +0   |
 | **Int 7**  | −2   | −2   | **Wis 10** | +0   | +0   | **Cha 6**  | −2   | −2   |
 
-**Immunities** Poison; Charmed, Exhaustion, Poisoned **Senses** Darkvision 60 ft.; Passive Perception 10**Languages** Common
+**Immunities** Poison; Charmed, Exhaustion, Poisoned 
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** Common
 
 **CR** 1 (XP 200; PB +2)
 

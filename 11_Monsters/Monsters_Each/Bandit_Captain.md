@@ -17,7 +17,11 @@
 
 **Gear** Pistol, Scimitar, Studded Leather Armor
 
-**Senses** Passive Perception 10 **Languages** Common, Thieves' Cant **CR** 2 (XP 450; PB +2)
+**Senses** Passive Perception 10 
+
+**Languages** Common, Thieves' Cant 
+
+**CR** 2 (XP 450; PB +2)
 
 ## Actions
 

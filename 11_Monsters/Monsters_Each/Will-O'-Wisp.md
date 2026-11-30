@@ -17,7 +17,11 @@
 
 **Immunities** Lightning, Poison; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious
 
-**Senses** Darkvision 120 ft.; Passive Perception 12 **Languages** Common plus one other language **CR** 2 (XP 450; PB +2)
+**Senses** Darkvision 120 ft.; Passive Perception 12 
+
+**Languages** Common plus one other language 
+
+**CR** 2 (XP 450; PB +2)
 
 ## Traits
 

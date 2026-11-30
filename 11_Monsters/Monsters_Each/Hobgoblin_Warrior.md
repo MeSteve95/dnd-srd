@@ -13,7 +13,11 @@
 | **Str 13** | +1   | +1   | **Dex 12** | +1   | +1   | **Con 12** | +1   | +1   |
 | **Int 10** | +0   | +0   | **Wis 10** | +0   | +0   | **Cha 9**  | −1   | −1   |
 
-**Gear** Half Plate Armor, Longbow, Longsword, Shield **Senses** Darkvision 60 ft.; Passive Perception 10**Languages** Common, Goblin
+**Gear** Half Plate Armor, Longbow, Longsword, Shield 
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** Common, Goblin
 
 **CR** 1/2 (XP 100; PB +2)
 

@@ -17,7 +17,11 @@
 
 **Vulnerabilities** Cold
 
-**Immunities** Fire, Poison; Exhaustion, Poisoned **Senses** Darkvision 60 ft.; Passive Perception 10**Languages** Primordial (Ignan, Terran)
+**Immunities** Fire, Poison; Exhaustion, Poisoned 
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** Primordial (Ignan, Terran)
 
 **CR** 1/2 (XP 100; PB +2)
 

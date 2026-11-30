@@ -17,7 +17,11 @@
 
 **Resistances** Cold, Lightning
 
-**Immunities** Fire, Poison; Charmed, Frightened, Poisoned **Senses** Truesight 120 ft.; Passive Perception 19 **Languages** Abyssal; telepathy 120 ft.
+**Immunities** Fire, Poison; Charmed, Frightened, Poisoned 
+
+**Senses** Truesight 120 ft.; Passive Perception 19 
+
+**Languages** Abyssal; telepathy 120 ft.
 
 **CR** 19 (XP 22,000; PB +6)
 

@@ -13,7 +13,11 @@
 | **Str 16** | +3   | +3   | **Dex 12** | +1   | +1   | **Con 17** | +3   | +3   |
 | **Int 9**  | −1   | −1   | **Wis 11** | +0   | +0   | **Cha 9**  | −1   | −1   |
 
-**Gear** Greataxe, Hide Armor **Senses** Passive Perception 10 **Languages** Common
+**Gear** Greataxe, Hide Armor 
+
+**Senses** Passive Perception 10 
+
+**Languages** Common
 
 **CR** 2 (XP 450; PB +2)
 

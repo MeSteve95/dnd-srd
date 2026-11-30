@@ -13,7 +13,11 @@
 | **Str 16** | +3   | +3   | **Dex 12** | +1   | +1   | **Con 12** | +1   | +1   |
 | **Int 9**  | −1   | −1   | **Wis 8**  | −1   | −1   | **Cha 6**  | −2   | −2   |
 
-**Skills** Athletics +5, Perception +3, Stealth +5 **Senses** Blindsight 30 ft.; Passive Perception 13**Languages** None
+**Skills** Athletics +5, Perception +3, Stealth +5 
+
+**Senses** Blindsight 30 ft.; Passive Perception 13
+
+**Languages** None
 
 **CR** 1/4 (XP 50; PB +2)
 

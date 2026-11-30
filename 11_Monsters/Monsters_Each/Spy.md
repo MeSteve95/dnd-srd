@@ -13,9 +13,11 @@
 | **Str 10** | +0   | +0   | **Dex 15** | +2   | +2   | **Con 10** | +0   | +0   |
 | **Int 12** | +1   | +1   | **Wis 14** | +2   | +2   | **Cha 16** | +3   | +3   |
 
-**Skills** Deception +5, Insight +4, Investigation +5,
+**Skills** Deception +5, Insight +4, Investigation +5, Perception +6, Sleight of Hand +4, Stealth +6 
 
-Perception +6, Sleight of Hand +4, Stealth +6 **Gear** Hand Crossbow, Shortsword, Thieves' Tools**Senses** Passive Perception 16
+**Gear** Hand Crossbow, Shortsword, Thieves' Tools
+
+**Senses** Passive Perception 16
 
 **Languages** Common plus one other language
 

@@ -15,7 +15,11 @@
 
 **Resistances** Necrotic
 
-**Immunities** Poison; Charmed, Exhaustion, Poisoned **Senses** Darkvision 60 ft.; Passive Perception 10**Languages** Common
+**Immunities** Poison; Charmed, Exhaustion, Poisoned 
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** Common
 
 **CR** 2 (XP 450; PB +2)
 

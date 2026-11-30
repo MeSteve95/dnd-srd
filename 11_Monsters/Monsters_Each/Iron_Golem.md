@@ -15,7 +15,11 @@
 
 **Immunities** Fire, Poison, Psychic; Charmed, Exhaustion,
 
-Frightened, Paralyzed, Petrified, Poisoned **Senses** Darkvision 120 ft.; Passive Perception 10**Languages** Understands Common plus two other languages but can't speak
+Frightened, Paralyzed, Petrified, Poisoned 
+
+**Senses** Darkvision 120 ft.; Passive Perception 10
+
+**Languages** Understands Common plus two other languages but can't speak
 
 **CR** 16 (XP 15,000; PB +5)
 

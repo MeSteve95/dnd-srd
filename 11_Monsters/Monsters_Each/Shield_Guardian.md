@@ -13,9 +13,7 @@
 | **Str 18** | +4   | +4   | **Dex 8**  | −1   | −1   | **Con 18** | +4   | +4   |
 | **Int 7**  | −2   | −2   | **Wis 10** | +0   | +0   | **Cha 3**  | −4   | −4   |
 
-**Immunities** Poison; Charmed, Exhaustion, Frightened,
-
-Paralyzed, Petrified, Poisoned
+**Immunities** Poison; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
 
 **Senses** Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 10
 

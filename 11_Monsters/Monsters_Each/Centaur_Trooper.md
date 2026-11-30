@@ -13,7 +13,13 @@
 | **Str 18** | +4   | +4   | **Dex 14** | +2   | +2   | **Con 14** | +2   | +2   |
 | **Int 9**  | −1   | −1   | **Wis 13** | +1   | +1   | **Cha 11** | +0   | +0   |
 
-**Skills** Athletics +6, Perception +3 **Gear** Breastplate, Longbow, Pike **Senses** Passive Perception 13**Languages** Elvish, Sylvan
+**Skills** Athletics +6, Perception +3 
+
+**Gear** Breastplate, Longbow, Pike 
+
+**Senses** Passive Perception 13
+
+**Languages** Elvish, Sylvan
 
 **CR** 2 (XP 450; PB +2)
 

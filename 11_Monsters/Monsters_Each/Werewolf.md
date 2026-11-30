@@ -9,7 +9,11 @@
 
 **Gear** Longbow
 
-**Senses** Darkvision 60 ft.; Passive Perception 14 **Languages** Common (can't speak in wolf form) **CR** 3 (XP 700; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 14 
+
+**Languages** Common (can't speak in wolf form) 
+
+**CR** 3 (XP 700; PB +2)
 
 ## Traits
 

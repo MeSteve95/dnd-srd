@@ -15,7 +15,11 @@
 
 **Skills** Stealth +6, Survival +3
 
-**Gear** Chain Shirt, Javelins (6), Morningstar **Senses** Darkvision 60 ft.; Passive Perception 11**Languages** Common, Goblin
+**Gear** Chain Shirt, Javelins (6), Morningstar 
+
+**Senses** Darkvision 60 ft.; Passive Perception 11
+
+**Languages** Common, Goblin
 
 **CR** 3 (XP 700; PB +2)
 

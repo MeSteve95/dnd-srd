@@ -19,7 +19,11 @@
 
 **Immunities** Necrotic, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned
 
-**Senses** Truesight 60 ft.; Passive Perception 19 **Languages** Common plus three other languages **CR**15 (XP 13,000, or 15,000 in lair; PB +5)
+**Senses** Truesight 60 ft.; Passive Perception 19 
+
+**Languages** Common plus three other languages 
+
+**CR**15 (XP 13,000, or 15,000 in lair; PB +5)
 
 ## Traits
 

@@ -15,7 +15,11 @@
 
 **Skills** Stealth +6
 
-**Gear** Leather Armor, Scimitar, Shield, Shortbow **Senses** Darkvision 60 ft.; Passive Perception 9**Languages** Common, Goblin
+**Gear** Leather Armor, Scimitar, Shield, Shortbow 
+
+**Senses** Darkvision 60 ft.; Passive Perception 9
+
+**Languages** Common, Goblin
 
 **CR** 1/4 (XP 50; PB +2)
 

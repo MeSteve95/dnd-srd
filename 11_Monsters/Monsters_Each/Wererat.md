@@ -17,7 +17,11 @@
 
 **Gear** Hand Crossbow
 
-**Senses** Darkvision 60 ft.; Passive Perception 14 **Languages** Common (can't speak in rat form) **CR** 2 (XP 450; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 14 
+
+**Languages** Common (can't speak in rat form) 
+
+**CR** 2 (XP 450; PB +2)
 
 ## Actions
 

@@ -17,7 +17,11 @@
 
 **Resistances** Cold, Fire, Poison, Psychic
 
-**Senses** Darkvision 60 ft.; Passive Perception 15 **Languages** Abyssal, Common, Infernal; telepathy 60 ft. **CR** 4 (XP 1,100; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 15 
+
+**Languages** Abyssal, Common, Infernal; telepathy 60 ft. 
+
+**CR** 4 (XP 1,100; PB +2)
 
 ## Traits
 

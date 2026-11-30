@@ -13,7 +13,11 @@
 | **Str 16** | +3   | +3   | **Dex 13** | +1   | +1   | **Con 15** | +2   | +2   |
 | **Int 14** | +2   | +2   | **Wis 15** | +2   | +2   | **Cha 16** | +3   | +3   |
 
-**Skills** Deception +7, Insight +4, Stealth +5 **Senses** Darkvision 60 ft.; Passive Perception 12**Languages** Abyssal, Common
+**Skills** Deception +7, Insight +4, Stealth +5 
+
+**Senses** Darkvision 60 ft.; Passive Perception 12
+
+**Languages** Abyssal, Common
 
 **CR** 4 (XP 1,100; PB +2)
 

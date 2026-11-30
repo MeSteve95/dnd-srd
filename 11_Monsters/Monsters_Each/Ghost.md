@@ -17,7 +17,11 @@
 
 **Immunities** Necrotic, Poison; Charmed, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained
 
-**Senses** Darkvision 60 ft.; Passive Perception 11 **Languages** Common plus one other language **CR** 4 (XP 1,100; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 11 
+
+**Languages** Common plus one other language 
+
+**CR** 4 (XP 1,100; PB +2)
 
 ## Traits
 

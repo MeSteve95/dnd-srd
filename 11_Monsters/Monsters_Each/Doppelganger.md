@@ -17,7 +17,11 @@
 
 **Immunities** Charmed
 
-**Senses** Darkvision 60 ft.; Passive Perception 11 **Languages** Common plus three other languages **CR**3 (XP 700; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 11 
+
+**Languages** Common plus three other languages 
+
+**CR**3 (XP 700; PB +2)
 
 ## Actions
 

@@ -19,7 +19,11 @@
 
 **Immunities** Charmed
 
-**Senses** Darkvision 120 ft.; Passive Perception 15 **Languages** Abyssal, Common, Infernal, Primordial**CR** 5 (XP 1,800; PB +3)
+**Senses** Darkvision 120 ft.; Passive Perception 15 
+
+**Languages** Abyssal, Common, Infernal, Primordial
+
+**CR** 5 (XP 1,800; PB +3)
 
 ## Traits
 

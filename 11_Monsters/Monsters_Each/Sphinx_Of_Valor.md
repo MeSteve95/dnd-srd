@@ -17,7 +17,11 @@
 
 **Resistances** Necrotic, Radiant
 
-**Immunities** Psychic; Charmed, Frightened **Senses** Truesight 120 ft.; Passive Perception 22**Languages** Celestial, Common
+**Immunities** Psychic; Charmed, Frightened 
+
+**Senses** Truesight 120 ft.; Passive Perception 22
+
+**Languages** Celestial, Common
 
 **CR** 17 (XP 18,000, or 20,000 in lair; PB +6)
 

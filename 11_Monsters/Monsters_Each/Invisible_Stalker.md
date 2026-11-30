@@ -17,9 +17,11 @@
 
 **Resistances** Bludgeoning, Piercing, Slashing
 
-**Immunities** Poison; Exhaustion, Grappled, Paralyzed,
+**Immunities** Poison; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious 
 
-Petrified, Poisoned, Prone, Restrained, Unconscious **Senses** Darkvision 60 ft.; Passive Perception 18**Languages** Common, Primordial (Auran)
+**Senses** Darkvision 60 ft.; Passive Perception 18
+
+**Languages** Common, Primordial (Auran)
 
 **CR** 6 (XP 2,300; PB +3)
 

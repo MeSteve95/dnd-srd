@@ -15,7 +15,11 @@
 
 **Skills** Stealth +6
 
-**Gear** Chain Shirt, Scimitar, Shield, Shortbow **Senses** Darkvision 60 ft.; Passive Perception 9**Languages** Common, Goblin
+**Gear** Chain Shirt, Scimitar, Shield, Shortbow 
+
+**Senses** Darkvision 60 ft.; Passive Perception 9
+
+**Languages** Common, Goblin
 
 **CR** 1 (XP 200; PB +2)
 

@@ -13,9 +13,11 @@
 | **Str 17** | +3   | +3   | **Dex 14** | +2   | +2   | **Con 10** | +0   | +0   |
 | **Int 1**  | −5   | −5   | **Wis 3**  | −4   | −4   | **Cha 1**  | −5   | −5   |
 
-**Immunities** Poison, Psychic; Charmed, Deafened,
+**Immunities** Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
 
-Exhaustion, Frightened, Paralyzed, Petrified, Poisoned **Senses** Blindsight 60 ft.; Passive Perception 6**Languages** None
+**Senses** Blindsight 60 ft.; Passive Perception 6
+
+**Languages** None
 
 **CR** 2 (XP 450; PB +2)
 

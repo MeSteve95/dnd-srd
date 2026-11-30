@@ -15,7 +15,11 @@
 
 **Skills** Stealth +4
 
-**Immunities** Poison; Exhaustion, Petrified, Poisoned **Senses** Darkvision 60 ft.; Passive Perception 10**Languages** Primordial (Terran)
+**Immunities** Poison; Exhaustion, Petrified, Poisoned 
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** Primordial (Terran)
 
 **CR** 2 (XP 450; PB +2)
 

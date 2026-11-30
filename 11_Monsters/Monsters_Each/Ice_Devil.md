@@ -13,7 +13,13 @@
 | **Str 21** | +5   | +5   | **Dex 14** | +2   | +7   | **Con 18** | +4   | +9   |
 | **Int 18** | +4   | +4   | **Wis 15** | +2   | +7   | **Cha 18** | +4   | +9   |
 
-**Skills** Insight +7, Perception +7, Persuasion +9 **Immunities** Cold, Fire, Poison; Poisoned **Senses**Blindsight 120 ft.; Passive Perception 17 **Languages** Infernal; telepathy 120 ft.
+**Skills** Insight +7, Perception +7, Persuasion +9 
+
+**Immunities** Cold, Fire, Poison; Poisoned 
+
+**Senses**Blindsight 120 ft.; Passive Perception 17 
+
+**Languages** Infernal; telepathy 120 ft.
 
 **CR** 14 (XP 11,500; PB +5)
 

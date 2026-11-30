@@ -17,7 +17,11 @@
 
 **Resistances** Radiant
 
-**Immunities** Charmed, Exhaustion, Frightened **Senses** Truesight 120 ft.; Passive Perception 21**Languages** All; telepathy 120 ft.
+**Immunities** Charmed, Exhaustion, Frightened 
+
+**Senses** Truesight 120 ft.; Passive Perception 21
+
+**Languages** All; telepathy 120 ft.
 
 **CR** 16 (XP 15,000; PB +5)
 

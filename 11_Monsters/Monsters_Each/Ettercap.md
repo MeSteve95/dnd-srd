@@ -13,7 +13,11 @@
 | **Str 14** | +2   | +2   | **Dex 15** | +2   | +2   | **Con 13** | +1   | +1   |
 | **Int 7**  | −2   | −2   | **Wis 12** | +1   | +1   | **Cha 8**  | −1   | −1   |
 
-**Skills** Perception +3, Stealth +4, Survival +3 **Senses** Darkvision 60 ft.; Passive Perception 13**Languages** None
+**Skills** Perception +3, Stealth +4, Survival +3 
+
+**Senses** Darkvision 60 ft.; Passive Perception 13
+
+**Languages** None
 
 **CR** 2 (XP 450; PB +2)
 

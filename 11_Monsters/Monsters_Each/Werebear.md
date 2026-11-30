@@ -17,7 +17,11 @@
 
 **Gear** Handaxes (4)
 
-**Senses** Darkvision 60 ft.; Passive Perception 17 **Languages** Common (can't speak in bear form) **CR** 5 (XP 1,800; PB +3)
+**Senses** Darkvision 60 ft.; Passive Perception 17 
+
+**Languages** Common (can't speak in bear form) 
+
+**CR** 5 (XP 1,800; PB +3)
 
 ## Actions
 

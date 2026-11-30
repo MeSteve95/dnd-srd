@@ -13,7 +13,11 @@
 | **Str 1** | −5   | −5   | **Dex 1** | −5   | −5   | **Con 10** | +0   | +0   |
 | **Int 1** | −5   | −5   | **Wis 3** | −4   | −4   | **Cha 1**  | −5   | −5   |
 
-**Immunities** Blinded, Charmed, Deafened, Frightened **Senses** Blindsight 30 ft.; Passive Perception 6**Languages** None
+**Immunities** Blinded, Charmed, Deafened, Frightened 
+
+**Senses** Blindsight 30 ft.; Passive Perception 6
+
+**Languages** None
 
 **CR** 0 (XP 0; PB +2)
 

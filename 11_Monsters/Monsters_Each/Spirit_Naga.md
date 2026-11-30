@@ -13,7 +13,11 @@
 | **Str 18** | +4   | +4   | **Dex 17** | +3   | +6   | **Con 14** | +2   | +5   |
 | **Int 16** | +3   | +3   | **Wis 15** | +2   | +5   | **Cha 16** | +3   | +6   |
 
-**Immunities** Poison; Charmed, Poisoned **Senses** Darkvision 60 ft.; Passive Perception 12 **Languages**Abyssal, Common
+**Immunities** Poison; Charmed, Poisoned 
+
+**Senses** Darkvision 60 ft.; Passive Perception 12 
+
+**Languages** Abyssal, Common
 
 **CR** 8 (XP 3,900; PB +3)
 

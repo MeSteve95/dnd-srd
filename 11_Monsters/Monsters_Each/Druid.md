@@ -17,7 +17,11 @@
 
 **Gear** Studded Leather Armor
 
-**Senses** Passive Perception 15 **Languages** Common, Druidic, Sylvan **CR** 2 (XP 450; PB +2)
+**Senses** Passive Perception 15 
+
+**Languages** Common, Druidic, Sylvan 
+
+**CR** 2 (XP 450; PB +2)
 
 ## Actions
 

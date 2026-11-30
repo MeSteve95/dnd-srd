@@ -15,7 +15,11 @@
 
 **Skills** Stealth +2
 
-**Immunities** Fire, Poison; Exhaustion, Poisoned **Senses** Darkvision 60 ft.; Passive Perception 10**Languages** Primordial (Aquan, Ignan)
+**Immunities** Fire, Poison; Exhaustion, Poisoned 
+
+**Senses** Darkvision 60 ft.; Passive Perception 10
+
+**Languages** Primordial (Aquan, Ignan)
 
 **CR** 1/4 (XP 50; PB +2)
 

@@ -13,7 +13,11 @@
 | **Str 13** | +1   | +1   | **Dex 11** | +0   | +0   | **Con 11** | +0   | +0   |
 | **Int 8**  | −1   | −1   | **Wis 11** | +0   | +0   | **Cha 8**  | −1   | −1   |
 
-**Gear** Chain Shirt, Spear **Senses** Passive Perception 10 **Languages** Common
+**Gear** Chain Shirt, Spear 
+
+**Senses** Passive Perception 10 
+
+**Languages** Common
 
 **CR** 1/8 (XP 25; PB +2)
 

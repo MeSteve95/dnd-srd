@@ -13,7 +13,11 @@
 | **Str 18** | +4   | +4   | **Dex 12** | +1   | +1   | **Con 16** | +3   | +3   |
 | **Int 13** | +1   | +1   | **Wis 14** | +2   | +2   | **Cha 14** | +2   | +2   |
 
-**Skills** Arcana +5, Deception +4, Perception +4, Stealth +3 **Senses** Darkvision 60 ft.; Passive Perception 14 **Languages** Common, Elvish, Sylvan
+**Skills** Arcana +5, Deception +4, Perception +4, Stealth +3 
+
+**Senses** Darkvision 60 ft.; Passive Perception 14 
+
+**Languages** Common, Elvish, Sylvan
 
 **CR** 3 (XP 700; PB +2)
 

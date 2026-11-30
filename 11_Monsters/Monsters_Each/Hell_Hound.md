@@ -17,7 +17,11 @@
 
 **Immunities** Fire
 
-**Senses** Darkvision 60 ft.; Passive Perception 15 **Languages** Understands Infernal but can't speak **CR**3 (XP 700; PB +2)
+**Senses** Darkvision 60 ft.; Passive Perception 15 
+
+**Languages** Understands Infernal but can't speak 
+
+**CR**3 (XP 700; PB +2)
 
 ## Traits
 

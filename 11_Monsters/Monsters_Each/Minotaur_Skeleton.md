@@ -15,7 +15,13 @@
 
 **Vulnerabilities** Bludgeoning
 
-**Immunities** Poison; Exhaustion, Poisoned **Senses** Darkvision 60 ft.; Passive Perception 9 **Languages**Understands Abyssal but can't speak **CR** 2 (XP 450; PB +2)
+**Immunities** Poison; Exhaustion, Poisoned 
+
+**Senses** Darkvision 60 ft.; Passive Perception 9 
+
+**Languages** Understands Abyssal but can't speak 
+
+**CR** 2 (XP 450; PB +2)
 
 ## Actions
 
