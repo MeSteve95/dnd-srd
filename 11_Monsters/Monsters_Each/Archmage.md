@@ -15,8 +15,6 @@
 
 **Skills** Arcana +13, History +9, Perception +6 
 
-**Immunities** Psychic; Charmed (with Mind Blank) 
-
 **Gear** Wand
 
 **Senses** Passive Perception 16
@@ -41,9 +39,7 @@
 
 ***2/Day Each:*** *Fly* , *Lightning Bolt* (level 7 version)
 
-***1/Day Each:*** *Cone of Cold* (level 9 version), *Mind Blank*
-
-(cast before combat), *Scrying* , *Teleport*
+***1/Day Each:*** *Cone of Cold* (level 9 version), *Mind Blank* (cast before combat), *Scrying* , *Teleport*
 
 ## Bonus Actions
 

@@ -13,7 +13,7 @@
 | **Str 17** | +3   | +3   | **Dex 12** | +1   | +1   | **Con 15** | +2   | +4   |
 | **Int 12** | +1   | +1   | **Wis 13** | +1   | +1   | **Cha 10** | +0   | +0   |
 
-**Immunities** Fire, Poison; Poisoned 
+**Immunities** Fire, Poison; Poisoned
 
 **Senses** Passive Perception 11 
 

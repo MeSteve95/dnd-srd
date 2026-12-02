@@ -21,7 +21,7 @@
 
 **Languages** Common plus three other languages 
 
-**CR**3 (XP 700; PB +2)
+**CR** 3 (XP 700; PB +2)
 
 ## Actions
 

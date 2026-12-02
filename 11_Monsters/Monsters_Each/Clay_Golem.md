@@ -15,13 +15,11 @@
 
 **Resistances** Bludgeoning, Piercing, Slashing
 
-**Immunities** Acid, Poison, Psychic; Charmed, Exhaustion,
-
-Frightened, Paralyzed, Petrified, Poisoned 
+**Immunities** Acid, Poison, Psychic; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned 
 
 **Senses** Darkvision 60 ft.; Passive Perception 9 
 
-**Languages**Common plus one other language 
+**Languages** Common plus one other language 
 
 **CR** 9 (XP 5,000; PB +4)
 
