@@ -17,7 +17,7 @@
 
 **Immunities** Cold, Fire, Poison; Poisoned 
 
-**Senses**Blindsight 120 ft.; Passive Perception 17 
+**Senses** Blindsight 120 ft.; Passive Perception 17 
 
 **Languages** Infernal; telepathy 120 ft.
 

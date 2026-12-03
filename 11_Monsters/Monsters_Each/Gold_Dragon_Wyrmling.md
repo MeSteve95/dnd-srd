@@ -21,7 +21,7 @@
 
 **Languages** Draconic
 
-**CR** 3 (700 XP; PB +2)
+**CR** 3 (XP 700; PB +2)
 
 ## Traits
 

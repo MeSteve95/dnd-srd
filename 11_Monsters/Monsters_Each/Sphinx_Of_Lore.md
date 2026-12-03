@@ -13,9 +13,7 @@
 | **Str 18** | +4   | +4   | **Dex 15** | +2   | +2   | **Con 16** | +3   | +3   |
 | **Int 18** | +4   | +4   | **Wis 18** | +4   | +4   | **Cha 18** | +4   | +4   |
 
-**Skills** Arcana +12, History +12, Perception +8,
-
-Religion +12
+**Skills** Arcana +12, History +12, Perception +8, Religion +12
 
 **Resistances** Necrotic, Radiant
 

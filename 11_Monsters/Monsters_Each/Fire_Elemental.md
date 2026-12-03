@@ -15,9 +15,7 @@
 
 **Resistances** Bludgeoning, Piercing, Slashing
 
-**Immunities** Fire, Poison; Exhaustion, Grappled, Paralyzed,
-
-Petrified, Poisoned, Prone, Restrained, Unconscious 
+**Immunities** Fire, Poison; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious 
 
 **Senses** Darkvision 60 ft.; Passive Perception 10
 

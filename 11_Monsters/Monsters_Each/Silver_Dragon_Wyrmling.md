@@ -21,7 +21,7 @@
 
 **Languages** Draconic
 
-**CR** 2 (450 XP; PB +2)
+**CR** 2 (XP 450; PB +2)
 
 ## Actions
 

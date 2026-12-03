@@ -6,7 +6,7 @@
 
 **HP** 135 (18d8 + 54)
 
-**Speed** 30 ft., 40 ft. (bear form only), Climb 30 ft. (bear form only)
+**Speed** 30 ft.
 
 |            | MOD  | SAVE |            | MOD  | SAVE |            | MOD  | SAVE |
 | :--------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |
@@ -19,7 +19,7 @@
 
 **Senses** Darkvision 60 ft.; Passive Perception 17 
 
-**Languages** Common (can't speak in bear form) 
+**Languages** Common 
 
 **CR** 5 (XP 1,800; PB +3)
 
@@ -35,4 +35,4 @@
 
 ## Bonus Actions
 
-***Shape-Shift.*** The werebear shape-shifts into a Large bear-humanoid hybrid form or a Large bear, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed.
+***Shape-Shift.*** The werebear shape-shifts into a Large bear-humanoid hybrid form or a Large bear, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. While transformed, its speed increases to 40 ft., and it gains a Climb speed of 30 ft.

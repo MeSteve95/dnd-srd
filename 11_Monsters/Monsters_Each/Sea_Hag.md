@@ -17,7 +17,7 @@
 
 **Languages** Common, Giant, Primordial (Aquan) 
 
-**CR**2 (XP 450; PB +2)
+**CR** 2 (XP 450; PB +2)
 
 ## Traits
 

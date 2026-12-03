@@ -15,9 +15,7 @@
 
 **Resistances** Acid, Fire
 
-**Immunities** Poison; Exhaustion, Grappled, Paralyzed,
-
-Petrified, Poisoned, Prone, Restrained, Unconscious 
+**Immunities** Poison; Exhaustion, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Unconscious 
 
 **Senses** Darkvision 60 ft.; Passive Perception 10
 

@@ -13,9 +13,7 @@
 | **Str 24** | +7   | +7   | **Dex 9**  | −1   | −1   | **Con 20** | +5   | +5   |
 | **Int 3**  | −4   | −4   | **Wis 11** | +0   | +0   | **Cha 1**  | −5   | −5   |
 
-**Immunities** Fire, Poison, Psychic; Charmed, Exhaustion,
-
-Frightened, Paralyzed, Petrified, Poisoned 
+**Immunities** Fire, Poison, Psychic; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned 
 
 **Senses** Darkvision 120 ft.; Passive Perception 10
 

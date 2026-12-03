@@ -6,7 +6,7 @@
 
 **HP** 120 (16d8 + 48)
 
-**Speed** 30 ft., 40 ft. (tiger form only)
+**Speed** 30 ft.
 
 |            | MOD  | SAVE |            | MOD  | SAVE |            | MOD  | SAVE |
 | :--------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |
@@ -19,7 +19,7 @@
 
 **Senses** Darkvision 60 ft.; Passive Perception 15 
 
-**Languages** Common (can't speak in tiger form) 
+**Languages** Common
 
 **CR** 4 (XP 1,100; PB +2)
 
@@ -39,4 +39,4 @@ Points, it instead becomes a **Weretiger** under the GM's control and has 10 Hit
 
 ***Prowl (Tiger or Hybrid Form Only).*** The weretiger moves up to its Speed without provoking Opportunity Attacks. At the end of this movement, the weretiger can take the Hide action.
 
-***Shape-Shift.*** The weretiger shape-shifts into a Large tiger-humanoid hybrid or a Large tiger, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed.
+***Shape-Shift.*** The weretiger shape-shifts into a Large tiger-humanoid hybrid or a Large tiger, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. While transformed, its speed increases to 40 ft.

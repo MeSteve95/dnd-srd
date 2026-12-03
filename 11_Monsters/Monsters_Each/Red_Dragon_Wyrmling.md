@@ -6,7 +6,7 @@
 
 **HP** 75 (10d8 + 30)
 
-**Speed 3**0 ft., Climb 30 ft., Fly 60 ft.
+**Speed** 30 ft., Climb 30 ft., Fly 60 ft.
 
 |            | MOD  | SAVE |            | MOD  | SAVE |            | MOD  | SAVE |
 | :--------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |

@@ -1,5 +1,13 @@
 # Werewolf
 
+*Medium or Small Monstrosity (Lycanthrope), Chaotic Evil*
+
+**AC** 15 **Initiative** +4 (14)
+
+**HP** 71 (11d8 + 22)
+
+**Speed** 30 ft.
+
 |            | MOD  | SAVE |            | MOD  | SAVE |            | MOD  | SAVE |
 | :--------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |
 | **Str 16** | +3   | +3   | **Dex 14** | +2   | +2   | **Con 14** | +2   | +2   |
@@ -11,7 +19,7 @@
 
 **Senses** Darkvision 60 ft.; Passive Perception 14 
 
-**Languages** Common (can't speak in wolf form) 
+**Languages** Common
 
 **CR** 3 (XP 700; PB +2)
 
@@ -31,4 +39,4 @@
 
 ## Bonus Actions
 
-***Shape-Shift.*** The werewolf shape-shifts into a Large wolf-humanoid hybrid or a Medium wolf, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed.
+***Shape-Shift.*** The werewolf shape-shifts into a Large wolf-humanoid hybrid or a Medium wolf, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. While transformed, its Speed is increased to 40 ft.

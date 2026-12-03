@@ -15,9 +15,7 @@
 
 **Vulnerabilities** Thunder
 
-**Immunities** Poison; Exhaustion, Paralyzed, Petrified,
-
-Poisoned, Unconscious
+**Immunities** Poison; Exhaustion, Paralyzed, Petrified, Poisoned, Unconscious
 
 **Senses** Darkvision 60 ft., Tremorsense 60 ft.; Passive Perception 10
 

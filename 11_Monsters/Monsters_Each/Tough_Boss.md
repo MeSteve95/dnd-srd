@@ -2,7 +2,7 @@
 
 *Medium or Small Humanoid, Neutral*
 
-**AC** 16  **Initiative** +2 (12)
+**AC** 16 **Initiative** +2 (12)
 
 **HP** 82 (11d8 + 33)
 
@@ -17,7 +17,7 @@
 
 **Senses** Passive Perception 10
 
-**Languages** Common, plus one other language
+**Languages** Common plus one other language
 
 **CR** 4 (XP 1,100; PB +2)
 

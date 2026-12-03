@@ -6,7 +6,7 @@
 
 **HP** 60 (11d8 + 11)
 
-**Speed** 30 ft., Climb 30 ft.
+**Speed** 30 ft.
 
 |            | MOD  | SAVE |            | MOD  | SAVE |            | MOD  | SAVE |
 | :--------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |
@@ -19,7 +19,7 @@
 
 **Senses** Darkvision 60 ft.; Passive Perception 14 
 
-**Languages** Common (can't speak in rat form) 
+**Languages** Common
 
 **CR** 2 (XP 450; PB +2)
 
@@ -37,4 +37,4 @@
 
 ## Bonus Actions
 
-***Shape-Shift.*** The wererat shape-shifts into a Medium rat-humanoid hybrid or a Small rat, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed.
+***Shape-Shift.*** The wererat shape-shifts into a Medium rat-humanoid hybrid or a Small rat, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. While transformed, it gains a Climb Speed of 30 ft.

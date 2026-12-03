@@ -21,7 +21,7 @@
 
 **Languages** Common plus two other languages 
 
-**CR**13 (XP 10,000, or 11,500 in lair; PB +5)
+**CR** 13 (XP 10,000, or 11,500 in lair; PB +5)
 
 ## Traits
 

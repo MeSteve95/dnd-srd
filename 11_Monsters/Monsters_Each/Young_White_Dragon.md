@@ -21,7 +21,7 @@
 
 **Languages** Common, Draconic
 
-**CR** 6 (2,300 XP; PB +3)
+**CR** 6 (XP 2,300; PB +3)
 
 ## Traits
 

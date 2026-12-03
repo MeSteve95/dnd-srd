@@ -6,7 +6,7 @@
 
 **HP** 97 (15d8 + 30)
 
-**Speed** 30 ft., 40 ft. (boar form only)
+**Speed** 30 ft.
 
 |            | MOD  | SAVE |            | MOD  | SAVE |            | MOD  | SAVE |
 | :--------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |
@@ -19,7 +19,7 @@
 
 **Senses** Passive Perception 12
 
-**Languages** Common (can't speak in boar form)
+**Languages** Common
 
 **CR** 4 (XP 1,100; PB +2)
 
@@ -37,4 +37,4 @@ Points, it instead becomes a **Wereboar** under the GM's control and has 10 Hit 
 
 ## Bonus Actions
 
-***Shape-Shift.*** The wereboar shape-shifts into a Medium boar-humanoid hybrid or a Small boar, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed.
+***Shape-Shift.*** The wereboar shape-shifts into a Medium boar-humanoid hybrid or a Small boar, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. While transformed, its speed increases to 40 ft.

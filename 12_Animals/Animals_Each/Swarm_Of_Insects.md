@@ -6,7 +6,7 @@
 
 **HP** 19 (3d8 + 6)
 
-**Speed** 20 ft., Climb or Fly 20 ft. (GM's choice)
+**Speed** 20 ft., Climb 20 ft., Fly 20 ft.
 
 |           | MOD  | SAVE |            | MOD  | SAVE |            | MOD  | SAVE |
 | :-------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |

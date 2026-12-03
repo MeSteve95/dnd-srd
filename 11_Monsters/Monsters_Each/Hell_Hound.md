@@ -21,7 +21,7 @@
 
 **Languages** Understands Infernal but can't speak 
 
-**CR**3 (XP 700; PB +2)
+**CR** 3 (XP 700; PB +2)
 
 ## Traits
 
