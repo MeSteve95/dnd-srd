@@ -27,9 +27,7 @@
 
 ***Mace.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Bludgeoning damage plus 2 (1d4) Radiant damage.
 
-***Radiant Flame.*** *Ranged Attack Roll:* +4, range 60 ft.
-
-*Hit:* 7 (2d6) Radiant damage.
+***Radiant Flame.*** *Ranged Attack Roll:* +4, range 60 ft. *Hit:* 7 (2d6) Radiant damage.
 
 ***Spellcasting.*** The priest casts one of the following spells, using Wisdom as the spellcasting ability:
 

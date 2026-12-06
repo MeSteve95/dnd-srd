@@ -35,13 +35,11 @@
 
 ***Rend.*** *Melee Attack Roll:* +11, reach 10 ft. *Hit:* 13 (2d6 + 6) Slashing damage plus 4 (1d8) Acid damage.
 
-***Acid Breath (Recharge 5-6).*** *Dexterity Saving Throw:*
-
-DC 18, each creature in a 60-foot-long, 5-footwide Line. *Failure:* 54 (12d8) Acid damage. *Success:* Half damage.
+***Acid Breath (Recharge 5-6).*** *Dexterity Saving Throw:* DC 18, each creature in a 60-foot-long, 5-footwide Line. *Failure:* 54 (12d8) Acid damage. *Success:* Half damage.
 
 ***Spellcasting.*** The dragon casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 17, +9 to hit with spell attacks):
 
-***At Will:*** *Acid Arrow* (level 3 version), *Detect Magic* , *Fear*
+***At Will:*** *Acid Arrow* (level 3 version), *Detect Magic*, *Fear*
 
 ***1/Day Each:*** *Speak with Dead* , *Vitriolic Sphere*
 

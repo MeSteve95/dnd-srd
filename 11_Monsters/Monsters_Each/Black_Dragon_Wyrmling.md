@@ -33,6 +33,4 @@
 
 ***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Slashing damage plus 2 (1d4) Acid damage.
 
-***Acid Breath (Recharge 5-6).*** *Dexterity Saving Throw:*
-
-DC 11, each creature in a 15-foot-long, 5-footwide Line. *Failure:* 22 (5d8) Acid damage. *Success:* Half damage.
+***Acid Breath (Recharge 5-6).*** *Dexterity Saving Throw:* DC 11, each creature in a 15-foot-long, 5-footwide Line. *Failure:* 22 (5d8) Acid damage. *Success:* Half damage.

@@ -25,7 +25,7 @@
 
 ***Legendary Resistance (3/Day).*** If the unicorn fails a saving throw, it can choose to succeed instead.
 
-***Magic Resistance*** **.** The unicorn has Advantage on saving throws against spells and other magical effects.
+***Magic Resistance.*** The unicorn has Advantage on saving throws against spells and other magical effects.
 
 ## Actions
 
@@ -51,6 +51,4 @@
 
 ***Charging Horn.*** The unicorn moves up to half its Speed without provoking Opportunity Attacks, and it makes one Radiant Horn attack.
 
-***Shimmering Shield.*** The unicorn targets itself or one creature it can see within 60 feet of itself. The target gains 10 (3d6) Temporary Hit Points, and its AC increases by 2 until the end of the unicorn's next turn.
-
-The unicorn can't take this action again until the start of its next turn.
+***Shimmering Shield.*** The unicorn targets itself or one creature it can see within 60 feet of itself. The target gains 10 (3d6) Temporary Hit Points, and its AC increases by 2 until the end of the unicorn's next turn. The unicorn can't take this action again until the start of its next turn.

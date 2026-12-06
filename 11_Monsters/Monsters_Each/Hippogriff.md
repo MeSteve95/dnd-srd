@@ -23,9 +23,7 @@
 
 ## Traits
 
-***Flyby.*** The hippogriff doesn't provoke an Opportunity
-
-Attack when it flies out of an enemy's reach.
+***Flyby.*** The hippogriff doesn't provoke an Opportunity Attack when it flies out of an enemy's reach.
 
 ## Actions
 

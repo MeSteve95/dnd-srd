@@ -31,9 +31,9 @@
 
 ***At Will:*** *Light* , *Thaumaturgy*
 
-**2/Day:** *Command*
+***2/Day:*** *Command*
 
-**1/Day:** *Hold Person*
+***1/Day:*** *Hold Person*
 
 ## Bonus Actions
 

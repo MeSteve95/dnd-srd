@@ -31,9 +31,7 @@
 
 ***Multiattack.*** The succubus makes one Fiendish Touch attack and uses Charm or Draining Kiss.
 
-***Fiendish Touch.*** *Melee Attack Roll:* +7, reach 5 ft. *Hit:*
-
-16 (2d10 + 5) Psychic damage.
+***Fiendish Touch.*** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 16 (2d10 + 5) Psychic damage.
 
 ***Charm.*** The succubus casts *Dominate Person* (level 8 version), requiring no spell components and using Charisma as the spellcasting ability (spell save DC 15).
 

@@ -29,6 +29,4 @@
 
 ***Shortsword.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Piercing damage.
 
-***Longbow.*** *Ranged Attack Roll:* +4, range 150/600 ft.
-
-*Hit:* 6 (1d8 + 2) Piercing damage.
+***Longbow.*** *Ranged Attack Roll:* +4, range 150/600 ft. *Hit:* 6 (1d8 + 2) Piercing damage.

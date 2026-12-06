@@ -29,15 +29,11 @@
 
 ## Actions
 
-***Multiattack.*** The dragon makes three Rend attacks. It can replace one attack with a use of (A) Sleep Breath or
-
-(B) Spellcasting to cast *Scorching Ray* (level 3 version).
+***Multiattack.*** The dragon makes three Rend attacks. It can replace one attack with a use of (A) Sleep Breath or (B) Spellcasting to cast *Scorching Ray* (level 3 version).
 
 ***Rend.*** *Melee Attack Roll:* +14, reach 15 ft. *Hit:* 19 (2d10 + 8) Slashing damage plus 7 (2d6) Fire damage.
 
-***Fire Breath (Recharge 5-6)*** **.** *Dexterity Saving Throw:*
-
-DC 21, each creature in a 90-foot-long, 5-footwide Line. *Failure:* 58 (13d8) Fire damage. *Success:* Half damage.
+***Fire Breath (Recharge 5-6).*** *Dexterity Saving Throw:* DC 21, each creature in a 90-foot-long, 5-footwide Line. *Failure:* 58 (13d8) Fire damage. *Success:* Half damage.
 
 ***Sleep Breath.*** *Constitution Saving Throw:* DC 21, each creature in a 90-foot Cone. *Failure:* The target has the Incapacitated condition until the end of its next turn, at which point it repeats the save.*Second Failure:* The target has the Unconscious condition for 10 minutes. This effect ends for the target if it takes damage or a creature within 5 feet of it takes an action to wake it.
 
@@ -51,9 +47,7 @@ DC 21, each creature in a 90-foot-long, 5-footwide Line. *Failure:* 58 (13d8) Fi
 
 *Legendary Action Uses: 3 (4 in Lair). Immediately after another creature's turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.*
 
-***Blazing Light.*** The dragon uses Spellcasting to cast
-
-*Scorching Ray* (level 3 version).
+***Blazing Light.*** The dragon uses Spellcasting to cast *Scorching Ray* (level 3 version).
 
 ***Pounce.*** The dragon moves up to half its Speed, and it makes one Rend attack.
 

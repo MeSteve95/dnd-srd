@@ -35,9 +35,7 @@
 
 ***Rend.*** *Melee Attack Roll:* +16, reach 15 ft. *Hit:* 18 (2d8 + 9) Slashing damage plus 9 (2d8) Lightning damage.
 
-***Lightning Breath (Recharge 5-6)*** **.** *Dexterity Saving Throw:* DC 23, each creature in a 120-foot-long,
-
-10-foot-wide Line. *Failure:* 82 (15d10) Lightning damage. *Success:* Half damage.
+***Lightning Breath (Recharge 5-6).*** *Dexterity Saving Throw:* DC 23, each creature in a 120-foot-long, 10-foot-wide Line. *Failure:* 82 (15d10) Lightning damage. *Success:* Half damage.
 
 ***Repulsion Breath.*** *Strength Saving Throw:* DC 23, each creature in a 30-foot Cone. *Failure:* The target is pushed up to 60 feet straight away from the dragon and has the Prone condition.
 
@@ -51,9 +49,7 @@
 
 *Legendary Action Uses: 3 (4 in Lair). Immediately after another creature's turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.*
 
-***Guiding Light.*** The dragon uses Spellcasting to cast
-
-*Guiding Bolt* (level 2 version).
+***Guiding Light.*** The dragon uses Spellcasting to cast *Guiding Bolt* (level 2 version).
 
 ***Pounce.*** The dragon moves up to half its Speed, and it makes one Rend attack.
 

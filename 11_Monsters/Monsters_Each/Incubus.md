@@ -31,9 +31,7 @@
 
 ***Multiattack.*** The incubus makes two Restless Touch attacks.
 
-***Restless Touch.*** *Melee Attack Roll:* +7, reach 5 ft.
-
-*Hit:* 15 (3d6 + 5) Psychic damage, and the target is cursed for 24 hours or until the incubus dies. Until the curse ends, the target gains no benefit from finishing Short Rests.
+***Restless Touch.*** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 15 (3d6 + 5) Psychic damage, and the target is cursed for 24 hours or until the incubus dies. Until the curse ends, the target gains no benefit from finishing Short Rests.
 
 ***Spellcasting.*** The incubus casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 15):
 

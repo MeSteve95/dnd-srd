@@ -29,9 +29,7 @@
 
 ***Snake Hair.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 5 (1d4 + 3) Piercing damage plus 14 (4d6) Poison damage.
 
-***Poison Ray.*** *Ranged Attack Roll:* +5, range 150 ft. *Hit:*
-
-11 (2d8 + 2) Poison damage.
+***Poison Ray.*** *Ranged Attack Roll:* +5, range 150 ft. *Hit:* 11 (2d8 + 2) Poison damage.
 
 ## Bonus Actions
 

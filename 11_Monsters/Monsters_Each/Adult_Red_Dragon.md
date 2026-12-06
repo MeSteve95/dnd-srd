@@ -39,7 +39,7 @@
 
 ***At Will:*** *Command* (level 2 version), *Detect Magic* , *Scorching Ray*
 
-**1/Day:** *Fireball*
+***1/Day:*** *Fireball*
 
 ## Legendary Actions
 

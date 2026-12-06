@@ -35,4 +35,4 @@
 
 ***At Will:*** *Detect Evil and Good* , *Detect Magic*
 
-1/Day: *Clairvoyance*
+***1/Day:*** *Clairvoyance*

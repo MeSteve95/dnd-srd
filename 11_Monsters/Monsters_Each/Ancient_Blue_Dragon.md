@@ -41,7 +41,7 @@
 
 ***1/Day Each:*** *Scrying*, *Sending*
 
-### Legendary actions
+### Legendary Actions
 *Legendary Action Uses: 3 (4 in Lair). Immediately after another creature's turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.*
 
 ***Cloaked Flight.*** The dragon uses Spellcasting to cast *Invisibility* on itself, and it can fly up to half its Fly Speed. The dragon can't take this action again until the start of its next turn.

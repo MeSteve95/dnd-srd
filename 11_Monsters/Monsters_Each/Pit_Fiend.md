@@ -37,15 +37,11 @@
 
 ## Actions
 
-***Multiattack.*** The pit fiend makes one Bite attack, two
-
-Devilish Claw attacks, and one Fiery Mace attack.
+***Multiattack.*** The pit fiend makes one Bite attack, two Devilish Claw attacks, and one Fiery Mace attack.
 
 ***Bite.*** *Melee Attack Roll:* +14, reach 10 ft. *Hit:* 18 (3d6 + 8) Piercing damage. If the target is a creature, it must make the following saving throw. DC 21. The target has the Poisoned condition. While Poisoned, the target can't regain Hit Points and takes 21 (6d6) Poison damage at the start of each of its turns, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.
 
-***Devilish Claw.*** *Melee Attack Roll:* +14, reach 10 ft. *Hit:*
-
-26 (4d8 + 8) Necrotic damage.
+***Devilish Claw.*** *Melee Attack Roll:* +14, reach 10 ft. *Hit:* 26 (4d8 + 8) Necrotic damage.
 
 ***Fiery Mace.*** *Melee Attack Roll:* +14, reach 10 ft. *Hit:* 22 (4d6 + 8) Force damage plus 21 (6d6) Fire damage.
 

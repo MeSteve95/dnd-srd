@@ -27,6 +27,4 @@
 
 ***Multiattack.*** The dragon makes two Rend attacks.
 
-**Rend.** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 9 (1d10 + 4) Slashing damage plus 3 (1d6) Fire damage.
-
-*Fire Breath (Recharge 5-6).* *Dexterity Saving Throw:* DC 13, each creature in a 15-foot Cone. *Failure:*24 (7d6) Fire damage. Success: Half damage.
+***Rend.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 9 (1d10 + 4) Slashing damage plus 3 (1d6) Fire damage. *Fire Breath (Recharge 5-6).* *Dexterity Saving Throw:* DC 13, each creature in a 15-foot Cone. *Failure:*24 (7d6) Fire damage. Success: Half damage.

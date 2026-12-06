@@ -33,9 +33,7 @@
 
 ***Slam.*** *Melee Attack Roll:* +10, reach 5 ft. *Hit:* 15 (2d8 + 6) Bludgeoning damage plus 9 (2d8) Force damage.
 
-***Force Bolt.*** *Ranged Attack Roll:* +9, range 120 ft. *Hit:*
-
-22 (4d10) Force damage.
+***Force Bolt.*** *Ranged Attack Roll:* +9, range 120 ft. *Hit:* 22 (4d10) Force damage.
 
 ## Bonus Actions
 

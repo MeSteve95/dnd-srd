@@ -25,6 +25,4 @@
 
 ***Multiattack.*** The fungus makes two Rotting Touch attacks.
 
-***Rotting Touch.*** *Melee Attack Roll:* +2, reach 10 ft. *Hit:*
-
-4 (1d8) Necrotic damage.
+***Rotting Touch.*** *Melee Attack Roll:* +2, reach 10 ft. *Hit:* 4 (1d8) Necrotic damage.

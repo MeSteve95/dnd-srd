@@ -31,9 +31,7 @@
 
 ***Scratch.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Slashing damage.
 
-***Hand Crossbow (Humanoid or Hybrid Form Only).***
-
-*Ranged Attack Roll:* +5, range 30/120 ft. *Hit:* 6 (1d6 + 3) Piercing damage.
+***Hand Crossbow (Humanoid or Hybrid Form Only).*** *Ranged Attack Roll:* +5, range 30/120 ft. *Hit:* 6 (1d6 + 3) Piercing damage.
 
 ## Bonus Actions
 

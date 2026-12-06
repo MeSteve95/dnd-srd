@@ -29,9 +29,7 @@
 
 ***Pike.*** *Melee Attack Roll:* +6, reach 10 ft. *Hit:* 9 (1d10 + 4) Piercing damage.
 
-***Longbow.*** *Ranged Attack Roll:* +4, range 150/600 ft.
-
-*Hit:* 6 (1d8 + 2) Piercing damage.
+***Longbow.*** *Ranged Attack Roll:* +4, range 150/600 ft. *Hit:* 6 (1d8 + 2) Piercing damage.
 
 ## Bonus Actions
 

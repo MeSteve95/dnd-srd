@@ -27,7 +27,7 @@
 
 ## Traits
 
-***Lightning Absorption*** . Whenever the shambling mound is subjected to Lightning damage, it regains a number of Hit Points equal to the Lightning damage dealt.
+***Lightning Absorption.*** Whenever the shambling mound is subjected to Lightning damage, it regains a number of Hit Points equal to the Lightning damage dealt.
 
 ## Actions
 

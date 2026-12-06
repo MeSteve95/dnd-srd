@@ -33,9 +33,7 @@
 
 ***Multiattack.*** The devil makes three attacks, using Searing Fork or Hurl Flame in any combination. It can replace one attack with a use of Infernal Tail.
 
-***Searing Fork.*** *Melee Attack Roll:* +10, reach 10 ft. *Hit:*
-
-15 (2d8 + 6) Piercing damage plus 9 (2d8) Fire damage.
+***Searing Fork.*** *Melee Attack Roll:* +10, reach 10 ft. *Hit:* 15 (2d8 + 6) Piercing damage plus 9 (2d8) Fire damage.
 
 ***Hurl Flame.*** *Ranged Attack Roll:* +8, range 150 ft. *Hit:* 26 (5d8 + 4) Fire damage. If the target is a flammable object that isn't being worn or carried, it starts burning.
 

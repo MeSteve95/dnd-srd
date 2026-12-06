@@ -27,15 +27,7 @@
 
 ***Spider Climb.*** The vampire can climb difficult surfaces, including along ceilings, without needing to make an ability check.
 
-***Vampire Weakness.*** The vampire has these weaknesses:
-
-**Forbiddance.** The vampire can't enter a residence without an invitation from an occupant.
-
-**Running Water.** The vampire takes 20 Acid damage if it ends its turn in running water.
-
-**Stake to the Heart.** The vampire is destroyed if a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition.
-
-**Sunlight.** The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks.
+***Vampire Weakness.*** The vampire has these weaknesses: **Forbiddance.** The vampire can't enter a residence without an invitation from an occupant. **Running Water.** The vampire takes 20 Acid damage if it ends its turn in running water. **Stake to the Heart.** The vampire is destroyed if a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition. **Sunlight.** The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks.
 
 ## Actions
 

@@ -39,9 +39,7 @@
 
 ***Roar (3/Day).*** The sphinx emits a magical roar. Whenever it roars, the roar has a different effect, as detailed below (the sequence resets when it takes a Long Rest):
 
-**First Roar.** *Wisdom Saving Throw:* DC 20, each enemy in a 500-foot Emanation originating from the sphinx.
-
-*Failure:* The target has the Frightened condition for 1 minute.
+***First Roar.*** *Wisdom Saving Throw:* DC 20, each enemy in a 500-foot Emanation originating from the sphinx. *Failure:* The target has the Frightened condition for 1 minute.
 
 ***Second Roar.*** *Wisdom Saving Throw:* DC 20, each enemy in a 500-foot Emanation originating from the sphinx. *Failure:* The target has the Paralyzed condition, and it repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.
 

@@ -35,9 +35,7 @@
 
 ***Heated Blade.*** *Melee Attack Roll:* +10, reach 5 ft. *Hit:* 13 (2d6 + 6) Slashing damage plus 13 (2d12) Fire damage.
 
-***Hurl Flame.*** *Ranged Attack Roll:* +8, range 120 ft. *Hit:*
-
-24 (7d6) Fire damage.
+***Hurl Flame.*** *Ranged Attack Roll:* +8, range 120 ft. *Hit:*24 (7d6) Fire damage.
 
 ***Spellcasting.*** The efreeti casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 16):
 

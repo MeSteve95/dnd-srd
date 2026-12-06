@@ -23,9 +23,7 @@
 
 ***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Piercing damage.
 
-***Bone Bow.*** *Ranged Attack Roll:* +3, range 150/600 ft.
-
-*Hit:* 6 (1d10 + 1) Piercing damage.
+***Bone Bow.*** *Ranged Attack Roll:* +3, range 150/600 ft. *Hit:* 6 (1d10 + 1) Piercing damage.
 
 ## Bonus Actions
 

@@ -31,8 +31,6 @@
 
 ***Multiattack.*** The elemental makes two Thunderous Slam attacks.
 
-***Thunderous Slam.*** *Melee Attack Roll:* +8, reach 10 ft.
-
-*Hit:* 14 (2d8 + 5) Thunder damage.
+***Thunderous Slam.*** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 14 (2d8 + 5) Thunder damage.
 
 ***Whirlwind (Recharge 4-6).*** *Strength Saving Throw:* DC 13, one Medium or smaller creature in the elemental's space. *Failure:* 24 (4d10 + 2) Thunder damage, and the target is pushed up to 20 feet straight away from the elemental and has the Prone condition. *Success:* Half damage only.

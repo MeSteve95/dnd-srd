@@ -23,9 +23,7 @@
 
 ***Amphibious.*** The hag can breathe air and water.
 
-***Coven Magic.*** While within 30 feet of at least two hag allies, the hag can cast one of the following spells, requiring no Material components, using the spell's normal casting time, and using Intelligence as the spellcasting ability (spell save DC 11): *Augury* , *Find Familiar* , *Identify* , *Locate Object* , *Scrying* , or *Unseen Servant* .
-
-The hag must finish a Long Rest before using this trait to cast that spell again.
+***Coven Magic.*** While within 30 feet of at least two hag allies, the hag can cast one of the following spells, requiring no Material components, using the spell's normal casting time, and using Intelligence as the spellcasting ability (spell save DC 11): *Augury* , *Find Familiar* , *Identify* , *Locate Object* , *Scrying* , or *Unseen Servant*. The hag must finish a Long Rest before using this trait to cast that spell again.
 
 ***Vile Appearance.*** *Wisdom Saving Throw:* DC 11, any Beast or Humanoid that starts its turn within 30 feet of the hag and can see the hag's true form. *Failure:* The target has the Frightened condition until the start of its next turn. *Success:* The target is immune to this hag's Vile Appearance for 24 hours.
 

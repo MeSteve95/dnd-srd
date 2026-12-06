@@ -35,10 +35,8 @@
 
 ***Foreleg.*** *Melee Attack Roll:* +7, reach 10 ft. *Hit:* 13 (2d8 + 4) Piercing damage.
 
-***Poison Burst.*** *Ranged Attack Roll:* +6, range 120 ft. *Hit:*
-
-13 (3d6 + 3) Poison damage.
+***Poison Burst.*** *Ranged Attack Roll:* +6, range 120 ft. *Hit:* 13 (3d6 + 3) Poison damage.
 
 ## Bonus Actions
 
-***Magic of the Spider Queen (Recharge 5-6).*** The drider casts *Darkness* , *Faerie Fire* , or *Web* , requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 14).
+***Magic of the Spider Queen (Recharge 5-6).*** The drider casts *Darkness* , *Faerie Fire* , or *Web*, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 14).

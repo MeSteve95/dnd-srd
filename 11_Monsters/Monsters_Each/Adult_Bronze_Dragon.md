@@ -35,7 +35,7 @@
 
 ***Rend.*** *Melee Attack Roll:* +12, reach 10 ft. *Hit:* 16 (2d8 + 7) Slashing damage plus 5 (1d10) Lightning damage.
 
-***Lightning Breath (Recharge 5-6)*** ***.*** *Dexterity Saving Throw:* DC 19, each creature in a 90-foot-long, 5-footwide Line. *Failure:* 55 (10d10) Lightning damage. *Success:* Half damage.
+***Lightning Breath (Recharge 5-6).*** *Dexterity Saving Throw:* DC 19, each creature in a 90-foot-long, 5-footwide Line. *Failure:* 55 (10d10) Lightning damage. *Success:* Half damage.
 
 ***Repulsion Breath.*** *Strength Saving Throw:* DC 19, each creature in a 30-foot Cone. *Failure:* The target is pushed up to 60 feet straight away from the dragon and has the Prone condition.
 
@@ -49,12 +49,8 @@
 
 *Legendary Action Uses: 3 (4 in Lair). Immediately after another creature's turn, the dragon can expend a use to take one of the following actions. The dragon regains all expended uses at the start of each of its turns.*
 
-***Guiding Light.*** The dragon uses Spellcasting to cast
-
-*Guiding Bolt* (level 2 version).
+***Guiding Light.*** The dragon uses Spellcasting to cast *Guiding Bolt* (level 2 version).
 
 ***Pounce.*** The dragon moves up to half its Speed, and it makes one Rend attack.
 
-***Thunderclap.*** *Constitution Saving Throw:* DC 17, each creature in a 20-foot-radius Sphere centered on a point the dragon can see within 90 feet. *Failure:* 10 (3d6)
-
-Thunder damage, and the target has the Deafened condition until the end of its next turn.
+***Thunderclap.*** *Constitution Saving Throw:* DC 17, each creature in a 20-foot-radius Sphere centered on a point the dragon can see within 90 feet. *Failure:* 10 (3d6) Thunder damage, and the target has the Deafened condition until the end of its next turn.
