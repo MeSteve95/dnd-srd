@@ -10,6 +10,7 @@ This pointed hat has the following properties.
 
 Any spell you cast from the hat uses your spell save DC and spell attack bonus.
 
+## Failed Spell Effects Table
 | **1d100** | **Effect**                                                   |
 | --------- | ------------------------------------------------------------ |
 | 01-50     | You cast a random spell determined by rolling 1d10: on a **1** , *Enlarge/Reduce* (enlarge effect); on a **2** , *Enlarge/Reduce* (reduce effect); on a **3** , *Faerie Fire* ; on a **4** , *Fireball* ; on a **5** , *Gust of Wind* ; on a **6** , *Invisibility* (cast on yourself); on a **7** , *Lightning Bolt* ; on an **8** , *Phantasmal Force* ; on a **9** , *Polymorph* ; on a **10** , *Stinking Cloud* . |

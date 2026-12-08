@@ -6,6 +6,7 @@ When you take a Magic action to remove the stopper of this painted brass bottle,
 
 The first time the bottle is opened, the GM rolls on the following table to determine what happens.
 
+## Efreeti Bottle Effects
 | **1d10** | **Effect**                                                   |
 | -------- | ------------------------------------------------------------ |
 | 1        | The efreeti attacks you. After fighting for 5 rounds, the efreeti disappears, and the bottle loses its magic. |

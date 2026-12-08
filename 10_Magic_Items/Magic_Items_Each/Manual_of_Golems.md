@@ -8,8 +8,7 @@ To create a golem, you must spend the time shown on the table, working without i
 
 Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. See the *Monster Manual* for the golem's stat block. The golem is under your control, and it understands and obeys your commands.
 
-**Table:** Manual of Golems - Random Type
-
+## Golem Types
 | **1d20** | **Golem**   | **Time** | **Cost**   |
 | -------- | ----------- | -------- | ---------- |
 | 1-5      | Clay Golem  | 30 days  | 65,000 GP  |

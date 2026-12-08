@@ -10,35 +10,38 @@ The creature is Friendly to you and your allies, and it acts immediately after y
 
 Once three fuzzy objects have been pulled from the bag, the bag can't be used again until the next dawn.
 
-**Gray Bag of Tricks**
+## Gray Bag of Tricks
+| **1d8** | **Creature** |
+| ------- | ------------ |
+| 1       | Weasel       |
+| 2       | Giant Rat    |
+| 3       | Badger       |
+| 4       | Boar         |
+| 5       | Panther      |
+| 6       | Giant Badger |
+| 7       | Dire Wolf    |
+| 8       | Giant Elk    |
 
-Table: Bag of Tricks (Gray) - Random Creature
+## Rust Bag of Tricks
+| **1d8** | **Creature** |
+| ------- | ------------ |
+| 1       | Rat          |
+| 2       | Owl          |
+| 3       | Mastiff      |
+| 4       | Goat         |
+| 5       | Giant Goat   |
+| 6       | Giant Boar   |
+| 7       | Lion         |
+| 8       | Brown Bear   |
 
-| **1d8** | **Creature** |      | **1d8** | **Creature** |
-| ------- | ------------ | ---- | ------- | ------------ |
-| 1       | Weasel       |      | 5       | Panther      |
-| 2       | Giant Rat    |      | 6       | Giant Badger |
-| 3       | Badger       |      | 7       | Dire Wolf    |
-| 4       | Boar         |      | 8       | Giant Elk    |
-
-**Rust Bag of Tricks**
-
-Table: Bag of Tricks (Rust) - Random Creature
-
-| **1d8** | **Creature** |      | **1d8** | **Creature** |
-| ------- | ------------ | ---- | ------- | ------------ |
-| 1       | Rat          |      | 5       | Giant Goat   |
-| 2       | Owl          |      | 6       | Giant Boar   |
-| 3       | Mastiff      |      | 7       | Lion         |
-| 4       | Goat         |      | 8       | Brown Bear   |
-
-**Tan Bag of Tricks**
-
-Table: Bag of Tricks (Tan) - Random Creature
-
-| **1d8** | **Creature** |      | **1d8** | **Creature** |
-| ------- | ------------ | ---- | ------- | ------------ |
-| 1       | Jackal       |      | 5       | Black Bear   |
-| 2       | Ape          |      | 6       | Giant Weasel |
-| 3       | Baboon       |      | 7       | Giant Hyena  |
-| 4       | Axe Beak     |      | 8       | Tiger        |
+## Tan Bag of Tricks
+| **1d8** | **Creature** |
+| ------- | ------------ |
+| 1       | Jackal       |
+| 2       | Ape          |
+| 3       | Baboon       |
+| 4       | Axe Beak     |
+| 5       | Black Bear   |
+| 6       | Giant Weasel |
+| 7       | Giant Hyena  |
+| 8       | Tiger        |

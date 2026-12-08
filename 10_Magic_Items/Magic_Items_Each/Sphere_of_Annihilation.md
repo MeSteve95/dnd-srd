@@ -12,8 +12,7 @@ While in control of the sphere, you can take a Bonus Action to cause it to move 
 
 **Sphere Interactions.** If the sphere comes into contact with a planar portal (such as that created by the *Gate* spell) or an extradimensional space (such as that within a *Portable Hole),* the DM determines randomly what happens using the following table.
 
-**Table:** Sphere of Annihilation - Sphere Interactions
-
+## Sphere Interactions
 | **1d100** | **Result**                                                   |
 | --------- | ------------------------------------------------------------ |
 | 01-50     | The sphere is destroyed.                                     |

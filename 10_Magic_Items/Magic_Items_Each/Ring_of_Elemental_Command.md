@@ -22,6 +22,7 @@ Every *Ring of Elemental Command* has the following two properties:
 
 ***Spellcasting.*** The ring has 5 charges and regains 1d4 + 1 expended charges daily at dawn. While wearing the ring, you can cast a spell from it. Choose the spell from the list of available spells based on the Elemental Plane the ring is linked to, as shown in the following table. The table indicates how many charges you must expend to cast the spell, which has a save DC of 18.
 
+## Elemental Plane Spells
 | **Plane** | **Spells (Charges)**                                         |
 | --------- | ------------------------------------------------------------ |
 | Air       | *Chain Lightning* (3 charges), *Feather Fall* (0 charges), *Gust of Wind* (2 charges), *Wind Wall* (1 charge) |

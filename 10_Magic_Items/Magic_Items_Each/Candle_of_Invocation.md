@@ -8,13 +8,22 @@ While lit, the candle sheds Dim Light in a 30-foot radius. While you are within 
 
 Alternatively, when you light the candle for the first time, you can cast *Gate* with it. Doing so destroys the candle. The portal created by the spell links to a particular Outer Plane chosen by the GM or determined by rolling on the following table.
 
-| 1d100 | Outer Plane |      | 1d100 | Outer Plane    |
-| :---- | :---------- | :--- | :---- | :------------- |
-| 01-05 | Abyss       |      | 55-59 | Gehenna        |
-| 06-10 | Acheron     |      | 60-64 | Hades          |
-| 11-17 | Arborea     |      | 65-69 | Limbo          |
-| 18-25 | Arcadia     |      | 70-77 | Mechanus       |
-| 26-33 | Beastlands  |      | 78-85 | Mount Celestia |
-| 34-41 | Bytopia     |      | 86-90 | Nine Hells     |
-| 42-46 | Carceri     |      | 91-95 | Pandemonium    |
-| 47-54 | Elysium     |      | 96-00 | Ysgard         |
+## Outer Planes Table
+| 1d100 | Outer Plane |
+| :---- | :---------- |
+| 01-05 | Abyss       |
+| 06-10 | Acheron     |
+| 11-17 | Arborea     |
+| 18-25 | Arcadia     |
+| 26-33 | Beastlands  |
+| 34-41 | Bytopia     |
+| 42-46 | Carceri     |
+| 47-54 | Elysium     |
+| 55-59 | Gehenna        |
+| 60-64 | Hades          |
+| 65-69 | Limbo          |
+| 70-77 | Mechanus       |
+| 78-85 | Mount Celestia |
+| 86-90 | Nine Hells     |
+| 91-95 | Pandemonium    |
+| 96-00 | Ysgard         |

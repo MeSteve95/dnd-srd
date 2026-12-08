@@ -4,6 +4,7 @@
 
 You have Resistance to one damage type while wearing this ring. The gemstone in the ring indicates the type, which the GM chooses or determines randomly by rolling on the following table.
 
+## Gemstone Resistance Types
 | 1d10 | Damage Type | Gemstone   |
 | :--- | :---------- | :--------- |
 | 1    | Acid        | Pearl      |

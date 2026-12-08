@@ -8,6 +8,7 @@ Four types of *Horn of Valhalla* are known to exist, each made of a different me
 
 If you blow the horn without meeting its requirement, the summoned spirits attack you. If you meet the requirement, they are Friendly to you and your allies and follow your commands.
 
+## Horn Types
 | 1d100 | Horn Type | Spirits | Requirement                          |
 | :---- | :-------- | :------ | :----------------------------------- |
 | 01-40 | Silver    | 2       | None                                 |
